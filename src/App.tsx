@@ -1,12 +1,23 @@
 import './App.css'
+import { HashRouter as Router, Routes, Route } from "react-router-dom"
+
+// index
+import Home from './pages/Home'
+
+// pages
+
+// components
 
 function App() {
 
 
   return (
     <>
-    <h1>Savora landing page</h1>
-    <p>Starting date - 15 ianuarie 2026</p>
+      <Router>
+        <Routes>
+          <Route path='/' element={<Home />} />
+        </Routes>
+      </Router>
     </>
   )
 }
