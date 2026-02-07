@@ -3,7 +3,7 @@ import { VscMenu } from "react-icons/vsc";
 
 const Header = () => {
   return (
-    <div className="w-full justify-around items-center text-center flex bg-red-300 h-30">
+    <div className="w-full justify-around items-center text-center flex h-30">
       <span className="black-text text-2xl">
         <FiPhone />
       </span>

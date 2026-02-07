@@ -16,6 +16,22 @@
   font-display: swap;
 }
 
+@keyframes imageTransition {
+  from {
+    background-color: #fff;
+    opacity: 30%;
+  }
+  to {
+    background-color: #fff;
+    opacity: 100%;
+  }
+}
+
+.slideShow {
+  animation-name: "imageTransition";
+  animation-duration: 1s;
+}
+
 :root {
   background-color: #e5e4e2;
 }

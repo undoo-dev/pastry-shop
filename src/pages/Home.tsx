@@ -7,7 +7,7 @@ import Values from "../views/Home/Values";
 
 const Home = () => {
   return (
-    <main className="w-full flex-col justify-center items-center p-6">
+    <main className="w-full flex-col justify-center items-center px-30">
       <Main />
       <Catalogue />
       <Story />
